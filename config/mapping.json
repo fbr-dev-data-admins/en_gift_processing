@@ -592,6 +592,10 @@
     "D.2.2 TSM FY27 CYE - Denver": {
       "appeal": "WEBTSM",
       "fund": "Ind-U"
+    },
+    "Y.2.2 TSM FY27 CYE - WY": {
+      "appeal": "WEBTSM",
+      "fund": "Ind-U"
     }
   },
   "MATCH": [
