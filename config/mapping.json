@@ -616,6 +616,10 @@
     "D.1.1 Denver Donation Page - Left Aligned - Multistep International": {
       "appeal": "WEB",
       "fund": "Ind-U"
+    },
+    "Google Maps Address Test": {
+      "appeal": "WEB",
+      "fund": "Ind-U"
     }
   },
   "MATCH": [
