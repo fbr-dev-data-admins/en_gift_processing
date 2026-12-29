@@ -620,6 +620,10 @@
     "Google Maps Address Test": {
       "appeal": "WEB",
       "fund": "Ind-U"
+    },
+    "S.2.2 TSM FY27 CYE - WS": {
+      "appeal": "WEBTSM",
+      "fund": "Ind-U"
     }
   },
   "MATCH": [
